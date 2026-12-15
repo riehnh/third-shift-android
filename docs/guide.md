@@ -1,4 +1,4 @@
-[← Третья смена](../README.md) · [Досье](characters.md) · [Скачать APK](https://github.com/riehnh/third-shift-android/releases/download/v0.8.5/ThirdShift-085.apk)
+[← Третья смена](../README.md) · [Досье](characters.md) · [Скачать APK](https://github.com/riehnh/third-shift-android/releases/download/v0.8.6/ThirdShift-086.apk)
 
 # Памятка игрока
 
